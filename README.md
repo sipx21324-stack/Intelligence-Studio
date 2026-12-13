@@ -1,4 +1,4 @@
-# GANET AI — Production OS
+# Intelligence-Studio
 
 Next.js dashboard for AI employee production intelligence, with bilingual **English / فارسی** support and RTL for Persian.
 
