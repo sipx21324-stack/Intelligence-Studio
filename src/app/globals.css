@@ -1,0 +1,253 @@
+@import "tailwindcss";
+@import "@xyflow/react/dist/style.css";
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-fa: var(--font-vazirmatn), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), "JetBrains Mono", ui-monospace, monospace;
+
+  --color-ink-950: #06070b;
+  --color-ink-900: #0a0c12;
+  --color-ink-850: #0c0f17;
+  --color-ink-800: #0f131c;
+  --color-ink-750: #12161f;
+  --color-ink-700: #171c27;
+  --color-ink-600: #1d2331;
+  --color-ink-500: #262d3d;
+  --color-ink-400: #353d50;
+
+  --color-accent-50: #eff5ff;
+  --color-accent-300: #7fb0ff;
+  --color-accent-400: #5a93ff;
+  --color-accent-500: #3b7dff;
+  --color-accent-600: #2a5fe0;
+  --color-violet-400: #a78bfa;
+  --color-violet-500: #8b5cf6;
+  --color-violet-600: #7c3aed;
+  --color-teal-400: #2dd4bf;
+  --color-emerald-400: #34d399;
+  --color-amber-400: #fbbf24;
+  --color-rose-400: #fb7185;
+}
+
+@layer base {
+  * {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  html,
+  body {
+    height: 100%;
+  }
+  body {
+    background-color: var(--color-ink-950);
+    color: #e6eaf2;
+    font-family: var(--font-sans);
+    font-feature-settings: "cv02", "cv03", "cv04", "ss01";
+    overflow: auto;
+  }
+  body.font-fa {
+    font-family: var(--font-fa);
+    font-feature-settings: normal;
+  }
+  [dir="rtl"] .label-xs {
+    letter-spacing: 0.04em;
+  }
+  ::selection {
+    background: rgba(59, 125, 255, 0.35);
+  }
+}
+
+/* ---------- scrollbars ---------- */
+.scroll-slim {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.14) transparent;
+}
+.scroll-slim::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.scroll-slim::-webkit-scrollbar-track {
+  background: transparent;
+}
+.scroll-slim::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 999px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+.scroll-slim::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.22);
+  background-clip: padding-box;
+}
+
+/* ---------- surfaces ---------- */
+.glass {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.035) 0%, rgba(255, 255, 255, 0.008) 100%),
+    rgba(15, 19, 28, 0.72);
+  backdrop-filter: blur(14px) saturate(120%);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+}
+.panel {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.028), rgba(255, 255, 255, 0)) #0f131c;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  box-shadow:
+    0 1px 0 0 rgba(255, 255, 255, 0.04) inset,
+    0 18px 40px -24px rgba(0, 0, 0, 0.9);
+}
+.hairline {
+  border-color: rgba(255, 255, 255, 0.07);
+}
+.grid-bg {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.022) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.022) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+.noise::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* ---------- text ---------- */
+.tnum {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
+.label-xs {
+  font-size: 10px;
+  line-height: 1;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: rgba(230, 234, 242, 0.45);
+}
+
+/* ---------- animation ---------- */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.anim-in {
+  animation: fadeUp 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+@keyframes pulseRing {
+  0% {
+    box-shadow: 0 0 0 0 currentColor;
+    opacity: 0.7;
+  }
+  70% {
+    box-shadow: 0 0 0 6px currentColor;
+    opacity: 0;
+  }
+  100% {
+    box-shadow: 0 0 0 0 currentColor;
+    opacity: 0;
+  }
+}
+.pulse-dot::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 999px;
+  animation: pulseRing 2.2s ease-out infinite;
+}
+@keyframes shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(200%);
+  }
+}
+.shimmer::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.09), transparent);
+  animation: shimmer 2.6s linear infinite;
+}
+@keyframes dashFlow {
+  to {
+    stroke-dashoffset: -1000;
+  }
+}
+.edge-flow {
+  stroke-dasharray: 6 6;
+  animation: dashFlow 26s linear infinite;
+}
+
+/* ---------- recharts overrides ---------- */
+.recharts-cartesian-axis-tick text {
+  fill: rgba(230, 234, 242, 0.42);
+  font-size: 10.5px;
+  font-weight: 500;
+}
+.recharts-cartesian-grid line {
+  stroke: rgba(255, 255, 255, 0.055);
+}
+.recharts-tooltip-wrapper {
+  outline: none !important;
+}
+.recharts-radar-angle-axis text,
+.recharts-polar-angle-axis text {
+  fill: rgba(230, 234, 242, 0.45);
+  font-size: 10px;
+}
+.recharts-default-legend {
+  font-size: 11px !important;
+}
+
+/* ---------- react flow ---------- */
+.react-flow {
+  --xy-background-color: transparent;
+  background: transparent;
+}
+.react-flow__attribution {
+  display: none;
+}
+.react-flow__handle {
+  width: 8px;
+  height: 8px;
+  background: #3b7dff;
+  border: 2px solid #0a0c12;
+}
+.react-flow__edge-path {
+  stroke: rgba(255, 255, 255, 0.22);
+  stroke-width: 1.5;
+}
+.react-flow__edge.selected .react-flow__edge-path {
+  stroke: #3b7dff;
+}
+.react-flow__controls {
+  box-shadow: none;
+}
+.react-flow__controls-button {
+  background: #12161f;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  fill: #8d97ab;
+  color: #8d97ab;
+}
+.react-flow__controls-button:hover {
+  background: #1d2331;
+}
+.react-flow__minimap {
+  background: rgba(10, 12, 18, 0.9) !important;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 10px;
+}
+.react-flow__node.selected .wf-node {
+  border-color: rgba(59, 125, 255, 0.75);
+  box-shadow: 0 0 0 3px rgba(59, 125, 255, 0.14);
+}

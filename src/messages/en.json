@@ -1,0 +1,252 @@
+{
+  "meta": {
+    "title": "GANET AI — AI Employee Production Intelligence",
+    "description": "Enterprise operating system for AI content production, orchestration, provider benchmarking and cost intelligence."
+  },
+  "brand": {
+    "name": "GANET AI",
+    "tagline": "Production OS"
+  },
+  "nav": {
+    "groups": {
+      "command": "Command",
+      "intelligence": "Intelligence",
+      "governance": "Governance"
+    },
+    "items": {
+      "overview": "Overview",
+      "employees": "AI Employees",
+      "studio": "Production Studio",
+      "workflows": "Workflows",
+      "providers": "API Providers",
+      "benchmark": "Model Benchmark",
+      "cost": "Cost Intelligence",
+      "quality": "Quality Control",
+      "assets": "Assets Library",
+      "reports": "Reports & Analytics",
+      "settings": "Settings"
+    }
+  },
+  "pages": {
+    "overview": {
+      "title": "Executive Overview",
+      "subtitle": "Production intelligence across all workspaces",
+      "header": "Command center",
+      "description": "Live view of production volume, spend, quality gates and workforce utilization."
+    },
+    "employees": {
+      "title": "AI Employees",
+      "subtitle": "Orchestration, routing and workforce configuration",
+      "header": "AI workforce",
+      "description": "Configure agents, routing policies and capability stacks for every production role."
+    },
+    "studio": {
+      "title": "Production Studio",
+      "subtitle": "End-to-end video production workspace",
+      "header": "Production Studio",
+      "description": "Brief → generate → review → release in one controlled workspace."
+    },
+    "workflows": {
+      "title": "Workflow Builder",
+      "subtitle": "Node-based agent orchestration",
+      "header": "Workflows",
+      "description": "Compose multi-agent pipelines with gates, routers and provider failover."
+    },
+    "providers": {
+      "title": "API Providers",
+      "subtitle": "23 connected providers across 5 capability layers",
+      "header": "API Providers",
+      "description": "Health, latency, spend and model inventory for every connected provider."
+    },
+    "benchmark": {
+      "title": "Model Benchmark Lab",
+      "subtitle": "Standardised evaluation across providers",
+      "header": "Benchmark Lab",
+      "description": "Compare quality, latency and cost with weighted scoring across scenarios."
+    },
+    "cost": {
+      "title": "Cost Intelligence",
+      "subtitle": "Estimation, budget governance and profitability",
+      "header": "Cost Intelligence",
+      "description": "Estimate production cost, track budget burn and surface savings opportunities."
+    },
+    "quality": {
+      "title": "Quality Control",
+      "subtitle": "AI review, human review and release gating",
+      "header": "Quality Control",
+      "description": "Score outputs, run human gates and control release readiness."
+    },
+    "assets": {
+      "title": "Assets Library",
+      "subtitle": "2,418 production assets under management",
+      "header": "Assets Library",
+      "description": "Browse, tag and reuse production assets across workspaces."
+    },
+    "reports": {
+      "title": "Reports & Analytics",
+      "subtitle": "Volume, cost, quality and performance analytics",
+      "header": "Reports & Analytics",
+      "description": "Exportable views for volume, spend, quality and agent performance."
+    },
+    "settings": {
+      "title": "Settings",
+      "subtitle": "Workspace, routing, governance and access control",
+      "header": "Settings",
+      "description": "Workspace preferences, routing rules, governance and access control."
+    }
+  },
+  "sidebar": {
+    "budgetLabel": "Feb budget",
+    "used": "{amount} used",
+    "left": "{amount} left",
+    "collapse": "Collapse",
+    "expand": "Expand"
+  },
+  "topbar": {
+    "search": "Search projects, agents, models…",
+    "workspaces": "Workspaces",
+    "createWorkspace": "Create workspace",
+    "usage": "Usage",
+    "notifications": "Notifications",
+    "markAllRead": "Mark all read",
+    "seats": "{count} seats",
+    "profile": {
+      "account": "Account preferences",
+      "apiVault": "API vault access",
+      "audit": "Audit log",
+      "billing": "Billing & plans",
+      "signOut": "Sign out",
+      "plan": "Enterprise · Owner"
+    }
+  },
+  "command": {
+    "placeholder": "Search projects, agents, providers, actions…",
+    "groups": {
+      "navigate": "Navigate",
+      "actions": "Actions",
+      "recent": "Recent"
+    },
+    "items": {
+      "navOverview": "Executive Overview",
+      "navEmployees": "AI Employees",
+      "navStudio": "Production Studio",
+      "navProviders": "API Providers",
+      "navBenchmark": "Model Benchmark Lab",
+      "navCost": "Cost Intelligence",
+      "navQuality": "Quality Control",
+      "navReports": "Reports & Analytics",
+      "actNew": "New production",
+      "actBenchmark": "Run benchmark scenario S-03",
+      "actReroute": "Re-route video tier to Seedance",
+      "actApprove": "Approve PRJ-4821",
+      "actExport": "Export cost report (CSV)",
+      "recent1": "PRJ-4821 · Aurora Sneaker Launch",
+      "recent2": "Kling 2.1 Master",
+      "recent3": "S-05 Multilingual dub",
+      "recent4": "PRJ-4802 · Holiday Bundle"
+    }
+  },
+  "footer": {
+    "build": "GANET AI Production OS · v2.8.1 · Prototype build — demonstration data only",
+    "region": "Region: us-east-1 / eu-west-4",
+    "status": "All systems nominal"
+  },
+  "locale": {
+    "label": "Language",
+    "en": "English",
+    "fa": "فارسی"
+  },
+  "common": {
+    "demo": "Prototype build — demonstration data only. Figures refresh from mock datasets."
+  },
+  "landing": {
+    "kicker": "AI Employee Production OS",
+    "title": "Run a full AI production studio from one command center.",
+    "subtitle": "Orchestrate AI employees, route providers, gate quality and control cost — in English and فارسی.",
+    "ctaPrimary": "Create workspace",
+    "ctaSecondary": "Sign in",
+    "ctaDemo": "Open live demo",
+    "heroAlt": "AI production control room",
+    "nav": {
+      "features": "Capabilities",
+      "studio": "Studio",
+      "workforce": "Workforce"
+    },
+    "stats": {
+      "s1n": "8",
+      "s1l": "AI employees",
+      "s2n": "23",
+      "s2l": "API providers",
+      "s3n": "99.3%",
+      "s3l": "API success",
+      "s4n": "RTL",
+      "s4l": "Persian ready"
+    },
+    "featuresKicker": "Platform",
+    "featuresTitle": "Everything a production team needs to ship AI video at scale.",
+    "f1t": "AI workforce",
+    "f1b": "Specialist agents for strategy, script, image, video, voice, edit and QC — each with routing and budget.",
+    "f2t": "Production studio",
+    "f2b": "Brief to release in one workspace: generate, review, version and export cinematic assets.",
+    "f3t": "Quality & cost",
+    "f3b": "Human gates, model benchmarks and spend intelligence so every clip is approved and profitable.",
+    "studioKicker": "Studio",
+    "studioTitle": "From brief to master in a controlled pipeline.",
+    "studioBody": "Storyboards, stills, motion, voice and subtitles run as a single production with failover across video models.",
+    "studioAlt": "Cinematic product studio",
+    "workKicker": "Workforce",
+    "workTitle": "Eight AI employees, one operating system.",
+    "workBody": "Assign autonomy, temperature and provider per role. Probe agents live when API keys are connected.",
+    "workAlt": "AI employee council",
+    "ctaTitle": "Start producing this week.",
+    "ctaBody": "Register a workspace, invite reviewers, and run the Persian or English command center."
+  },
+  "auth": {
+    "login": "Sign in",
+    "register": "Create account",
+    "loginTitle": "Welcome back",
+    "loginSub": "Sign in to the GANET production command center.",
+    "registerTitle": "Create your workspace",
+    "registerSub": "One account. English and Persian. Demo data until you connect APIs.",
+    "name": "Full name",
+    "email": "Work email",
+    "password": "Password",
+    "submitLogin": "Sign in",
+    "submitRegister": "Create account",
+    "busy": "Please wait…",
+    "noAccount": "No account yet?",
+    "hasAccount": "Already registered?",
+    "demoHint": "Demo: demo@ganet.ai / demo1234",
+    "quote": "Production intelligence for teams that ship AI video every day.",
+    "photoAlt": "Production lead in studio",
+    "errors": {
+      "missing": "Fill in all required fields.",
+      "invalid": "Email or password is incorrect.",
+      "exists": "This email is already registered.",
+      "weak": "Use at least 6 characters.",
+      "network": "Network error. Try again."
+    }
+  },
+  "ui": {
+    "backendHybrid": "Backend hybrid · {n}/{total} APIs",
+    "backendOffline": "Backend offline",
+    "backendDemo": "Backend ready · add keys for live APIs",
+    "systemsOk": "All systems nominal",
+    "inFlight": "186 productions in flight",
+    "lastSync": "Last sync 38s ago",
+    "d7": "7 days",
+    "d28": "28 days",
+    "quarter": "Quarter",
+    "costReport": "Cost report",
+    "newProduction": "New production",
+    "viewAll": "View all",
+    "benchmark": "Benchmark",
+    "allStatuses": "All statuses",
+    "active": "Active",
+    "processing": "Processing",
+    "idle": "Idle",
+    "tableView": "Table view",
+    "cardView": "Card view",
+    "deployAgent": "Deploy agent"
+  }
+}
